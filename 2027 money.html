@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your 2027 Money Roadmap</title>
+<meta name="claude:search" content="A free interactive 2027 money roadmap: eleven stops on a route, including self-employed retirement options, from covering essentials and an emergency fund to retirement accounts, a brokerage account and investing for kids. Readers open each stop, use small calculators, check it off as the route line fills in, and can grab a free dashboard at any time. Soft cream and slate with pastel accents, like a transit map for your money.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: lowercase, warm, bestie who's good with money; IDEA: a transit map / road trip for your money;
+   PICTURE: a vertical route line with ten stations that fills as you check them off; COLOUR: Whealth slate on warm cream, Money Date pastels per leg;
+   TYPE: Instrument Serif italic lowercase + Open Sans; LAYOUT: one 680px column, route on the left, stops as quiet accordions */
+:root{color-scheme:light dark;--bg:light-dark(#F6F4F2,#1B2023);--card:light-dark(#FFFFFF,#252C2F);--ink:light-dark(#2E3133,#ECEAE6);--mute:light-dark(#5E6467,#B2B8BB);--line:light-dark(#DFDBD3,#394246);--slate:light-dark(#5F6E72,#A9BCC4);--on:light-dark(#FFFFFF,#1B2023);--butter:light-dark(#EFE3A6,#5E5626);--lav:light-dark(#DCCDF2,#4C3F67);--sage:light-dark(#CFE0C6,#3A4E33);--blue:light-dark(#C7DCEA,#33495A);--sand:light-dark(#EFDCC8,#4E4030)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:italic;line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--slate);font-weight:600;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--slate);outline-offset:2px;border-radius:6px}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{background:var(--slate);color:var(--on)}
+.hd .wrap{padding-block:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hd .nm{font-family:"Instrument Serif",serif;font-style:italic;font-size:20px;margin-right:auto}
+.hd .nm small{font-family:"Open Sans",sans-serif;font-style:normal;font-size:13px;opacity:.8;margin-left:6px}
+.trip{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.trip .mini{width:110px;height:8px;border-radius:99px;background:color-mix(in srgb,var(--on) 30%,transparent);overflow:hidden}
+.trip .mini i{display:block;height:100%;width:0;background:var(--butter);transition:width .5s}
+.intro{padding:40px 0 18px}
+.intro h1{font-size:clamp(42px,10vw,62px)}
+.intro p{color:var(--mute);margin:14px 0 0;max-width:33em}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;font-size:13px;font-weight:600;color:var(--mute)}
+.legend span{display:flex;align-items:center;gap:6px}.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+</style>
+<header class="hd" id="top">
+  <div class="wrap">
+    <span class="nm">whealth with meag <small>// free guide</small></span>
+    <span class="trip" aria-live="polite"><span id="tripTxt">0 of 11 stops</span><span class="mini" aria-hidden="true"><i id="miniFill"></i></span></span>
+  </div>
+</header>
+<main class="wrap">
+<section class="intro">
+  <h1>your 2027 money roadmap</h1>
+  <p>here’s exactly where your money should go in 2027, one stop at a time. tap a stop to open it, try the quick calculators, and check it off when you’ve got it handled. your progress saves automatically, so you can come back and pick up right where you left off !!!</p>
+  <p style="margin-top:12px"><a href="https://drive.google.com/drive/folders/14YFx3BSk1p06xNsQs9zct44zw7TGflci?usp=drive_link">grab the free $100k dashboard</a> to track it all as you go.</p>
+
+</section>
+
+<style>
+.route{position:relative;padding:38px 0 0;margin:0;list-style:none}
+.route::before{content:"";position:absolute;left:19px;top:30px;bottom:30px;width:4px;border-radius:4px;background:var(--line)}
+.route .fill{position:absolute;left:19px;top:20px;width:4px;border-radius:4px;background:var(--slate);height:0;transition:height .6s ease}
+.stop{position:relative;padding-left:56px;margin-bottom:14px}
+.dot b{font-weight:400}.dot{position:absolute;left:4px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--card);border:3px solid var(--line);display:grid;place-items:center;font-family:"Instrument Serif",serif;font-size:17px;transition:background .3s,border-color .3s}
+.stop.ok .dot{background:var(--slate);border-color:var(--slate);color:var(--on)}
+.stop.ok .dot b{display:none}.dot svg{display:none;width:16px;height:16px}.stop.ok .dot svg{display:block}
+.box{background:var(--card);border-radius:18px;border:1px solid var(--line);overflow:hidden}
+.box>button.sum{width:100%;display:flex;gap:12px;align-items:center;text-align:left;background:transparent;border:0;padding:14px 16px;min-height:62px}
+.sum .leg{width:6px;align-self:stretch;border-radius:6px;background:var(--lc);flex:none}
+.sum .tt{flex:1}
+.sum h2{font-size:clamp(24px,6vw,30px)}
+.sum .one{display:block;font-size:14px;color:var(--mute);margin-top:3px}
+.sum .chev{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;transition:transform .25s}
+.sum[aria-expanded=true] .chev{transform:rotate(180deg)}
+.det{padding:0 18px 20px 34px;display:none}
+.sum[aria-expanded=true]+.det{display:block}
+.det p{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.nums span{background:var(--lc);border-radius:10px;padding:6px 10px;font-size:14px;font-weight:600}
+.nums b{font-weight:700}
+.take{background:var(--bg);border-radius:14px;padding:12px 14px;margin:14px 0 0;font-size:15px}
+.take strong{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:19px;display:block}
+.check{margin-top:16px;display:flex;align-items:center;gap:10px;background:transparent;border:2px solid var(--slate);color:var(--slate);border-radius:12px;padding:10px 16px;font-weight:700;min-height:48px;width:100%;justify-content:center}
+.stop.ok .check{background:var(--slate);color:var(--on)}
+.yay{display:none;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:19px;margin-top:10px;color:var(--slate)}
+.stop.ok .yay{display:block;animation:up .5s ease}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.box{position:relative;overflow:visible;transition:background .3s}
+.sum[aria-expanded=true]{background:color-mix(in srgb,var(--lc) 35%,transparent);border-radius:18px 18px 0 0}
+.stk{position:absolute;right:-6px;top:-12px;transform:rotate(6deg);background:var(--lc);border:2px dashed color-mix(in srgb,var(--ink) 45%,transparent);border-radius:10px;padding:3px 9px;font-weight:800;font-size:13px;white-space:nowrap;box-shadow:0 3px 0 color-mix(in srgb,var(--ink) 15%,transparent);z-index:2}
+.stop:nth-child(odd) .stk{transform:rotate(-5deg)}
+.car{position:absolute;left:-1px;top:0;width:44px;height:40px;z-index:3;transition:top .7s cubic-bezier(.4,1.3,.5,1);filter:drop-shadow(0 2px 2px rgb(0 0 0/.2))}
+.check{position:relative}
+.car .bob{animation:bob 1.6s ease-in-out infinite;transform-origin:center}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-3px) rotate(3deg)}}
+.bit{position:fixed;pointer-events:none;z-index:50;font-weight:800;font-size:20px;animation:burst .9s ease-out forwards}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) scale(.6) rotate(0)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.2) rotate(var(--r))}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,140%);background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 18px;font-weight:700;z-index:40;transition:transform .4s cubic-bezier(.3,1.5,.5,1);max-width:calc(100% - 32px);text-align:center}
+.toast{opacity:0;visibility:hidden}.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+.toast em{font-family:"Instrument Serif",serif;font-weight:400;font-size:20px}
+</style>
+<ol class="route" id="route"><span class="fill" id="routeFill" aria-hidden="true"></span><svg class="car" id="car" viewBox="0 0 44 40" aria-hidden="true"><g class="bob"><path d="M17 9c-2-3-1-6 1-6 2 1 3 2 4 2s2-1 4-2c2 0 3 3 1 6z" fill="#E8D48A" stroke="#2E3133" stroke-width="1.4" stroke-linejoin="round"/><path d="M15.5 10.5h13" stroke="#5F6E72" stroke-width="2.6" stroke-linecap="round"/><path d="M17 12c-7 4-10 10-10 15 0 6 6 9 15 9s15-3 15-9c0-5-3-11-10-15z" fill="#EFE3A6" stroke="#2E3133" stroke-width="1.5" stroke-linejoin="round"/><text x="22" y="30" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="15" fill="#5F6E72">$</text><path d="M9 26c1-4 3-7 6-9" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".8"/><path d="M38 6l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1z" fill="#C9A93A"/><path d="M6 8l.7 1.6 1.6.7-1.6.7L6 12.6l-.7-1.6-1.6-.7 1.6-.7z" fill="#8E7BB5"/></g></svg></ol>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<style>
+.tool{border:1px solid var(--line);border-radius:14px;padding:14px;margin:6px 0 4px}
+.tool .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tool label{display:block;font-size:13px;font-weight:700;color:var(--mute)}
+.tool input{width:100%;font-size:17px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:4px;min-height:44px}
+.res{margin-top:12px;font-size:15px}
+.res big{display:block;font-family:"Instrument Serif",serif;font-size:clamp(30px,8vw,40px);line-height:1.1;white-space:nowrap}
+.jar{height:22px;border-radius:99px;background:var(--bg);border:1px solid var(--line);overflow:hidden;margin-top:10px}
+.jar i{display:block;height:100%;width:0;background:var(--lc);border-right:2px solid var(--slate);transition:width .4s}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:var(--bg);padding:5px;border-radius:12px;margin:6px 0 10px}
+.seg button{border:0;border-radius:9px;padding:10px;font-weight:700;background:transparent;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgb(0 0 0/.12)}
+.segout{font-size:15px;min-height:3.2em}
+.funds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.funds>div{border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.funds h3{font-size:20px}.funds ul{list-style:none;margin:6px 0 0;padding:0;font-size:13.5px;line-height:1.45}.funds li{padding:4px 0;border-top:1px solid var(--line)}
+@media(max-width:560px){.funds{grid-template-columns:1fr}}
+.kt{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.kt th,.kt td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.kt thead th{font-size:13px;color:var(--mute)}
+.kt tbody th{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:19px;white-space:nowrap}
+@media(max-width:600px){.kt thead{display:none}.kt tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.kt th,.kt td{border:0;padding:2px 0}.kt td::before{content:attr(data-l)": ";font-weight:700;color:var(--mute)}}
+</style>
+
+<style>
+.dest{margin:30px 0 16px;padding:30px 22px;border-radius:22px;background:var(--butter);text-align:center;position:relative}
+.dest .pin{width:48px;height:48px;margin:0 auto 8px}
+.dest h2{font-size:clamp(32px,8vw,46px)}
+.dest p{max-width:30em;margin:10px auto 0}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;margin-top:16px;background:var(--slate);color:var(--on);border-radius:14px;padding:12px 22px;font-weight:700;text-decoration:none}
+.go.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.locked{font-weight:700;margin-top:14px}
+.ft{font-size:13px;color:var(--mute);padding:6px 0 50px;line-height:1.55}
+</style>
+<section class="dest" id="dest" aria-live="polite">
+  <svg class="pin" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c-8 0-14 6-14 14 0 10 14 26 14 26s14-16 14-26c0-8-6-14-14-14z" fill="var(--slate)"/><circle cx="24" cy="18" r="5.5" fill="var(--butter)"/></svg>
+  <h2 id="destT">your free $100k dashboard</h2>
+  <p id="destP">track your net worth, debts, savings, credit, retirement and your kids’ investments, all in one place and it’s totally free!</p>
+  <div id="destGo"></div>
+  <p class="locked" id="destL"></p>
+</section>
+<p class="ft">2027 numbers come from IRS Notice 2026-66, Rev. Proc. 2026-24 and Rev. Proc. 2026-35. This guide is general education, not personalized financial, tax or investment advice. Some links are affiliate links, which means I may earn a commission at no extra cost to you. Your progress is saved only in this browser. © whealth with meag</p>
+</main>
+
+<script>
+{
+const HYSA='https://secure.money.com/pr/o8ffed3e3fb9';
+const DASH='https://drive.google.com/drive/folders/14YFx3BSk1p06xNsQs9zct44zw7TGflci?usp=drive_link';
+const PLAN='https://stan.store/whealthwithmeag/p/your-2027-money-plan';
+const take=(t)=>`<div class="take"><strong>meag's take</strong>${t}</div>`;
+const nums=a=>`<div class="nums">${a.map(x=>`<span>${x}</span>`).join('')}</div>`;
+const STOPS=[
+ {id:'basics',k:'every month',c:'blue',t:'the non-negotiables',o:'bills and minimums, before anything else',body:`<p>Before you save or invest a single dollar, make sure the basics are covered: your rent or mortgage, groceries, utilities, getting to and from work, insurance, and the minimum payment on every debt you have. These come first every month, no matter what 🫶🏼</p>${take('put every minimum payment on autopay. one missed payment can mean a late fee and a hit to your credit score, and future you deserves better than that!')}`},
+ {id:'cushion',k:'$1k goal',c:'blue',t:'a $1,000 cushion',o:'so a surprise doesn’t end up on a credit card',body:`<p>Next up, save your first $1,000 (or one month of essentials, if that feels more doable) in a <a href="${HYSA}">high-yield savings account</a>. Keep it separate from your checking account so you don’t accidentally spend it. It’s small on purpose, and we’ll build on it later!</p>${take('give the account a name like “do not touch.” I know it sounds silly, but it really works.')}`},
+ {id:'match',k:'free $$',c:'sage',t:'get your work match',o:'the easiest raise you’ll ever get',body:`<p>Does your job match your retirement contributions? (Ask your HR if you don’t know!) If so, put in at least enough to get your full match. If you don’t, you’re literally leaving free money on the table !!!</p><div class="tool"><div class="row"><div><label for="sal">yearly salary</label><input id="sal" type="number" inputmode="decimal" min="0" placeholder="60000"></div><div><label for="pct">match, % of pay</label><input id="pct" type="number" inputmode="decimal" min="0" max="25" step="0.5" placeholder="4"></div></div><div class="res">your employer adds up to<big id="mOut">$0 a year</big></div></div><p style="font-size:14px;color:var(--mute)">every company’s match works a little differently, so check your benefits portal to see how yours works.</p>`},
+ {id:'debt',k:'7%+ APR',c:'blue',t:'clear out your expensive debt',o:'anything at 7% interest or higher',body:`<p>Keep making the minimum payment on everything, then put all your extra money toward one debt at a time. pick the one that fits you 👇🏼</p><div class="seg" role="group" aria-label="Payoff style"><button type="button" data-s="a" aria-pressed="true">highest rate first</button><button type="button" data-s="b" aria-pressed="false">smallest balance first</button></div><p class="segout" id="segOut"></p>${take('it took me years to get good with money and realistic, non-restrictive budgeting is what helped me pay off thousands in debt while still investing and enjoying my life. you don’t have to be miserable to get out of debt!')}`},
+ {id:'full',k:'3–6 months',c:'blue',t:'your full safety net',o:'three to six months of essentials',body:`<p>Now let’s grow your cushion into a full emergency fund of 3–6 months of essential expenses, kept in your <a href="${HYSA}">high-yield savings account</a>. If you’re self-employed, have dependents or own a home, aim for closer to 6 months saved.</p><div class="tool"><label for="ess">your essentials per month</label><input id="ess" type="number" inputmode="decimal" min="0" placeholder="3000"><div class="row" style="margin-top:10px"><div class="res">3 months<big id="e3">$0</big></div><div class="res">6 months<big id="e6">$0</big></div></div></div>`},
+ {id:'ira',k:'$7,500',c:'sage',t:'invest in your IRA',o:'a retirement account that’s all yours',body:`${nums(['2027 limit: <b>$7,500</b>','age 50+: <b>$8,600</b>','that’s <b>$625</b>/month'])}<p>An IRA is a retirement account that’s all yours, so it goes with you no matter where you work. With a <b>Roth IRA</b>, you put in money you’ve already paid taxes on, and you can take it out tax-free in retirement. With a <b>traditional IRA</b>, you may get a tax break now, and you pay the taxes later when you take it out.</p><p style="font-size:14px;color:var(--mute)">heads up: you can’t contribute to a Roth if you earn too much. the cutoff phases in between $158,000–$173,000 of income if you’re single, and $250,000–$260,000 if you’re married filing jointly. there is a loophole for this, but consult with a professional for help with that!</p>${take('once your money is in the IRA, keep it simple. a target date fund or a broad index fund is all you need. here are 3 popular options at each of the big brokerages 👇🏼')}<div class="funds"><div><h3>Vanguard</h3><ul><li><b>Target Retirement 20XX</b> fund</li><li><b>VTI</b> // Total Stock Market ETF</li><li><b>VXUS</b> // Total International Stock ETF</li></ul></div><div><h3>Fidelity</h3><ul><li><b>Freedom Index 20XX</b> fund</li><li><b>FSKAX</b> // Total Market Index</li><li><b>FXAIX</b> // 500 Index</li></ul></div><div><h3>Schwab</h3><ul><li><b>Target Index 20XX</b> fund</li><li><b>SWTSX</b> // Total Stock Market Index</li><li><b>SWPPX</b> // S&amp;P 500 Index</li></ul></div></div><p style="font-size:14px;color:var(--mute);margin-top:10px">for a target date fund, pick the year closest to when you plan to retire (like 2060). these are examples to research, not personal recommendations.</p>`},
+ {id:'hsa',k:'$4,500 / $9,000',c:'sage',t:'the HSA (if you qualify)',o:'health money with three tax breaks',body:`${nums(['self-only: <b>$4,500</b>','family: <b>$9,000</b>','age 55+: <b>+$1,000</b>'])}<p>You can only open an HSA if you have a qualifying high-deductible health plan, but if you do, it’s so good! The money goes in before taxes, you can invest it and it grows tax-free, and you can take it out tax-free for medical costs. If you can pay for small medical bills out of your normal budget, your HSA can keep growing for later.</p>`},
+ {id:'k401',k:'$25,500',c:'sage',t:'turn up your 401(k)',o:'fill the jar toward the 2027 max',body:`${nums(['2027 limit: <b>$25,500</b>','age 50+: <b>$34,000</b>','ages 60–63: <b>$37,250</b>'])}<p>Once you’ve got the stops above handled, start raising how much you put into your 401(k), 403(b), 457(b) or TSP, a little at a time. Want to see how close you are to the max? Fill the jar 👇🏼</p><div class="tool"><div class="row"><div><label for="ksal">yearly salary</label><input id="ksal" type="number" inputmode="decimal" min="0" placeholder="70000"></div><div><label for="kpct">you contribute, % of pay</label><input id="kpct" type="number" inputmode="decimal" min="0" max="100" step="1" placeholder="6"></div></div><div class="jar" aria-hidden="true"><i id="jar"></i></div><div class="res" id="kOut">add your numbers to fill the jar</div></div>`},
+ {id:'selfemp',k:'$75k max',c:'sage',num:'8.5',t:'no 401(k)? you’ve got options',o:'retirement options for the self employed',body:`<p>If you’re self-employed, freelance or have a side business, you may not get a 401(k) through work, but you can open your own!</p><p>Here are the three best options for 2027 👇🏼</p><table class="kt"><thead><tr><th scope="col">account</th><th scope="col">best for</th><th scope="col">2027 limit</th></tr></thead><tbody>
+<tr><th scope="row">solo 401(k)</th><td data-l="best for">self-employed with no employees (a spouse who works in the business counts)</td><td data-l="2027 limit">up to $25,500 as the “employee,” plus an employer contribution of up to about 20% of your net self-employment income, max $75,000 total</td></tr>
+<tr><th scope="row">SEP IRA</th><td data-l="best for">the simplest setup, great for side income</td><td data-l="2027 limit">employer contributions only, up to about 20% of your net self-employment income, max $75,000</td></tr>
+<tr><th scope="row">SIMPLE IRA</th><td data-l="best for">small businesses with a few employees</td><td data-l="2027 limit">$17,500, or $21,500 if you’re 50+ ($22,750 at ages 60–63), plus a required employer match</td></tr></tbody></table>${take('a solo 401(k) usually lets you save the most, especially on a smaller income. and don’t forget, you can still open your own IRA from stop 6 on top of these! not self-employed? check this one off and keep going.')}`},
+{id:'free',k:'no cap',c:'lav',t:'your freedom fund',o:'investing you can reach anytime',body:`<p>A regular brokerage account is for the goals that don’t fit in a retirement account, like buying a house in ten years, taking a sabbatical or stepping back from work early. You’ll pay taxes on your gains when you sell, but there’s no limit on how much you can put in and no penalty for using it before retirement!</p>${take('this account gives you the most flexibility, but the least tax advantages so it’s important to maximize the prior tax-advantaged accounts first and then work on building this !!!')}`},
+ {id:'kids',k:'for your little ones',c:'lav',t:'investing for kids',o:'four accounts to look into',body:`<p>Once your own retirement is on track, you can start investing for your kids! Pick the account that matches your goal for them. Fun fact: in 2027 you can give up to $20,000 per person ($40,000 as a married couple) without touching your lifetime gift exemption.</p><table class="kt"><thead><tr><th scope="col">account</th><th scope="col">best for</th><th scope="col">good to know</th></tr></thead><tbody>
+<tr><th scope="row">529 plan</th><td data-l="best for">school, from kindergarten through college</td><td data-l="good to know">grows tax-free for education, and leftover money can move into your child’s Roth IRA (up to $35,000 total, once the account has been open 15+ years)</td></tr>
+<tr><th scope="row">custodial Roth IRA</th><td data-l="best for">teens with a job</td><td data-l="good to know">you can put in up to what they earned, max $7,500 in 2027</td></tr>
+<tr><th scope="row">UTMA / UGMA</th><td data-l="best for">any goal, anytime</td><td data-l="good to know">the money becomes your child’s at 18 or 21, depending on your state</td></tr>
+<tr><th scope="row">Trump account</th><td data-l="best for">babies and little kids</td><td data-l="good to know">kids who are U.S. citizens born 2025–2028 can get a $1,000 deposit from the government, and family and friends can add up to $5,000 a year</td></tr></tbody></table>`}
+];
+const CHECK='<svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const CHEV='<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const route=document.getElementById('route');
+let _c=0;const LBL=STOPS.map(s=>s.num||String(++_c));
+route.insertAdjacentHTML('beforeend',STOPS.map((s,i)=>`<li class="stop" id="${s.id}" style="--lc:var(--${s.c})"><span class="dot" aria-hidden="true"><b>${LBL[i]}</b>${CHECK}</span><div class="box"><span class="stk" aria-hidden="true">${s.k}</span><button type="button" class="sum" aria-expanded="${i===0}" aria-controls="d-${s.id}"><span class="leg" aria-hidden="true"></span><span class="tt"><h2>${s.t}</h2><span class="one">stop ${LBL[i]} // ${s.o}</span></span><span class="chev">${CHEV}</span></button><div class="det" id="d-${s.id}">${s.body}<button type="button" class="check" data-id="${s.id}" aria-pressed="false">check off stop ${LBL[i]}</button><div class="yay"></div></div></div></li>`).join(''));
+
+const KEY='wwm-roadmap-2027';
+let done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){done={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}};
+const n=()=>STOPS.filter(s=>done[s.id]).length;
+const $=id=>document.getElementById(id);
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+const CHEERS=['look at you go ✦','that’s a money move','future you says thank you','ok, financial icon','another stop down ✦','rich girl behavior','your wallet is glowing','you’re on a roll','keep that energy','so proud of you ✦'];
+const reduce=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+const burst=(el,big)=>{if(reduce())return;const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;const G=['$','✦','$','●','✦'],C=['#5F6E72','#C9A93A','#8E7BB5','#6E9461','#D98C7A'];
+ for(let i=0;i<(big?40:14);i++){const b=document.createElement('span');b.className='bit';b.textContent=G[i%G.length];b.style.color=C[i%C.length];b.style.left=cx+'px';b.style.top=cy+'px';const a=Math.random()*Math.PI*2,d=(big?140:60)+Math.random()*(big?160:70);b.style.setProperty('--dx',Math.cos(a)*d+'px');b.style.setProperty('--dy',(Math.sin(a)*d-(big?60:30))+'px');b.style.setProperty('--r',(Math.random()*360-180)+'deg');document.body.appendChild(b);setTimeout(()=>b.remove(),950)}};
+let tt;const toast=h=>{const t=$('toast');t.innerHTML=h;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2600)};
+const render=()=>{
+ const k=n(),T=STOPS.length;
+ $('tripTxt').textContent=`${k} of ${T} stops`;$('miniFill').style.width=(k/T*100)+'%';
+ let last=-1;STOPS.forEach((s,i)=>{const el=$(s.id),d=!!done[s.id];el.classList.toggle('ok',d);const b=el.querySelector('.check');b.setAttribute('aria-pressed',d);b.textContent=d?`stop ${LBL[i]} checked off ✓`:`check off stop ${LBL[i]}`;el.querySelector('.yay').textContent=d?CHEERS[i%CHEERS.length]:'';if(d)last=i});
+ const stops=[...route.querySelectorAll('.stop')];const tgt=last>=0?stops[last]:null;
+ $('routeFill').style.height=tgt?(tgt.offsetTop+16)+'px':'0px';const nx=STOPS.findIndex(s=>!done[s.id]);$('car').style.top=(nx>=0?stops[nx].offsetTop-34:stops[T-1].offsetTop+stops[T-1].offsetHeight-34)+'px';
+ const all=k===T;
+ $('destT').textContent=all?'you made it to the end!':'your free $100k dashboard';
+ $('destP').textContent=all?'you checked off every stop, I’m so proud of you! keep tracking your progress in your free $100k Dashboard. and if you want all your 2027 dates, goals and checklists in one place, the 2027 Money Plan has you covered.':'track your net worth, debts, savings, credit, retirement and your kids’ investments, all in one place and it’s totally free!';
+ $('destGo').innerHTML=`<a class="go" href="${DASH}">get my $100k dashboard</a><br><a class="go alt" href="${PLAN}">get your full 2027 money plan</a>`;
+ $('destL').textContent=all?'':(k?`${T-k} stop${T-k===1?'':'s'} left on your roadmap`:'');
+};
+route.addEventListener('click',e=>{
+ const sm=e.target.closest('.sum');if(sm){sm.setAttribute('aria-expanded',sm.getAttribute('aria-expanded')!=='true');render();return}
+ const c=e.target.closest('.check');
+ if(c){const id=c.dataset.id;done[id]=!done[id];save();render();
+  if(done[id]){const k=n();burst(c,k===STOPS.length);if(k===6)toast('<em>halfway there!</em> keep going ✦');else if(k===STOPS.length){toast('<em>you made it!</em> every stop is done ✦');setTimeout(()=>burst($('dest'),true),700)}const i=STOPS.findIndex(s=>s.id===id),nx=STOPS[i+1];
+   if(nx&&!done[nx.id]){const b=$(nx.id).querySelector('.sum');setTimeout(()=>{b.setAttribute('aria-expanded','true');render();$(nx.id).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})},500)}
+   else if(n()===STOPS.length)setTimeout(()=>$('dest').scrollIntoView({behavior:'smooth',block:'center'}),500)}
+  return}
+ const sg=e.target.closest('.seg button');if(sg){route.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b===sg));seg(sg.dataset.s)}
+});
+const seg=s=>{$('segOut').innerHTML=s==='a'?'<b>highest rate first.</b> list your debts from highest to lowest interest rate and go after the top one first. this saves you the most money overall.':'<b>smallest balance first.</b> list your debts from smallest to biggest balance and knock out the smallest one first. those quick wins keep you motivated!'};
+const num=id=>{const v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0};
+const calc=()=>{
+ const m=num('sal')*Math.min(num('pct'),25)/100;$('mOut').textContent=money(m)+' a year';
+ const e=num('ess');$('e3').textContent=money(e*3);$('e6').textContent=money(e*6);
+ const ks=num('ksal'),kp=Math.min(num('kpct'),100),c=Math.min(ks*kp/100,25500),p=c/25500*100;
+ $('jar').style.width=p+'%';
+ $('kOut').textContent=ks&&kp?`you’re putting in about ${money(c)} a year, so you’re ${Math.round(p)}% of the way to $25,500!`+(p<100&&ks?` bumping it up just 1% would be about ${money(ks/100/12)} more a month.`:' your jar is full!'):'add your numbers to fill the jar';
+};
+['sal','pct','ess','ksal','kpct'].forEach(id=>$(id).addEventListener('input',calc));
+addEventListener('resize',render);
+seg('a');calc();render();
+}
+</script>
+</body>
+</html>
